@@ -45,7 +45,7 @@ jupyter notebook notebook/UAS_Sequential_Climate.ipynb
 └── README.md
 ```
 
-## Tim
+## Kelompok 2:
 
 - Mufid Refaya
 - Harun Bless Kanaan Simamora
