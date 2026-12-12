@@ -48,4 +48,4 @@ jupyter notebook notebook/UAS_Sequential_Climate.ipynb
 ## Tim
 
 - Mufid Refaya
-- Harun
+- Harun Bless Kanaan Simamora
